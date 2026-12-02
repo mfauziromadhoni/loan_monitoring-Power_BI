@@ -36,7 +36,7 @@ Dashboard ini adalah **lapisan visualisasi** dari proyek [Loan Portfolio Monitor
 | Rekening kredit aktif | **144 rekening** | |
 | **NPL Ratio** | **6,6%** | 🔴 Di atas acuan sehat 5% |
 | Coverage agunan | **216,8%** | Agunan secara total melebihi outstanding |
-| Estimasi PPAP | **Rp [ISI: PPAP]** | Cadangan kerugian (disederhanakan) |
+| Estimasi PPAP | **Rp 402.03 juta** | Cadangan kerugian (disederhanakan) |
 | **Collection Rate** | **83,6%** | 🟡 Di bawah target 90% |
 | Debitur dalam Watch List | **40 debitur** | |
 | Kasus prioritas "Segera" | **15 kasus** | Perlu eskalasi ke komite kredit |
